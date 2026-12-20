@@ -8,7 +8,7 @@ description: >
   当用户要求"做成 HTML"、"美化这个文件"、"生成网页版"、"做个好看的页面"、
   "参考某网页做更美版本"、"把报告做成网页"时，必须使用此 skill。
   在生成前会与用户确认风格偏好和使用场景，确保输出符合需求。
-license: MIT
+license: LicenseRef-MITNC-1.0
 metadata:
   author: Blake 黑哥
   version: 1.3.3

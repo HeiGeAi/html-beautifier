@@ -75,7 +75,7 @@ git clone --depth 1 https://github.com/HeiGeAi/html-beautifier.git ~/.claude/ski
 当前版本：v1.3.3
 发布日期：2026-07-31
 作者：Blake 黑哥
-许可证：MIT License
+许可证：MITNC-1.0
 
 ## 相关链接
 
